@@ -51,7 +51,7 @@ The application integrates Binance and CoinGecko public APIs through a standalon
 
 ## Application Preview
 
-![CryptoCalc Desktop](Screenshot/CryptoCalc_Desktop.png)
+![CryptoCalc Desktop](screenshot/CryptoCalc_Desktop.png)
 
 ## Installation
 
